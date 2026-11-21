@@ -42,7 +42,8 @@ would fail without it.
 - Keys stay in the signer. The public process must not be able to read them
   or get arbitrary bytes signed.
 - Test certificates and keys are generated in the tests. Do not commit any.
-- Note user-visible changes in `CHANGELOG.md`.
+- Say in the pull request what a user would notice: it goes into the
+  [release notes](https://github.com/pulzar-net/basicstation-gate/releases).
 
 By contributing you agree that your contribution is licensed under
 Apache-2.0, the license of this project.
